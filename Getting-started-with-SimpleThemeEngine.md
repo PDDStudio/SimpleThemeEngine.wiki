@@ -36,3 +36,7 @@ Add the following lines to your project's `pom.xml` file between the `<dependenc
 
 Now you can re-fetch your dependencies. 
 If everything went fine you should be able to use the ThemeEngine inside your project.
+
+## Initialize the ThemeEngine
+
+To get started working with the ThemeEngine API you have to initialize the library in your application's main method. In this example the `MainActivity.class`'s `onCreate()` method is the main method.
