@@ -39,4 +39,4 @@ If everything went fine you should be able to use the ThemeEngine inside your pr
 
 ## Initialize the ThemeEngine
 
-To get started working with the ThemeEngine API you have to initialize the library in your application's main method. In this example the `MainActivity.class`'s `onCreate()` method is the main method.
+To get started working with the ThemeEngine API you have to initialize the library in your application's main method. In this example the startup method is the `onCreate(Bundle savedInstanceState)` method in the `MainActivity`, which is defined in the `AndroidManifest.xml` as launcher category (`<category android:name="android.intent.category.LAUNCHER" />`) 
