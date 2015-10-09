@@ -13,3 +13,44 @@ Some examples:
 * (All Layout's) background color
 * (CardView) background color
 * Items in an Adapter view
+* ...
+
+####How do I add theming functionality?
+All you have to do is add an `OnThemeChangedListener` into your class where your want to add theming support for views.
+For example, if you want to theme multiple views in your Activity, you add the `OnThemeChangedListener` into your activitie's class.
+
+#####Code
+```java
+public class MainActivity extends AppCompatActivity {
+
+    //Define the OnThemeChangedListener you want to use in your Application
+    private final OnThemeChangedListener onThemeChangedListener = new OnThemeChangedListener() {
+        @Override
+        public void onPrimaryColorChanged() {
+            //define events for primary color value changes
+        }
+
+        @Override
+        public void onPrimaryColorDarkChanged() {
+            //define events for primary dark color value changes
+        }
+
+        @Override
+        public void onAccentColorChanged() {
+            //define events for accent color value changes
+        }
+
+        @Override
+        public void onFontColorChanged(ThemeFontColor themeFontColor) {
+            //still without functionality - you can just leave this one empty
+        }
+
+        @Override
+        public void onApplicationStyleChanged(ApplicationTheme applicationTheme) {
+            //still without functionality - you can just leave this one empty
+        }
+    };
+
+    //.... your activity code
+}
+```
