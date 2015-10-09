@@ -66,3 +66,5 @@ protected void onCreate(Bundle savedInstanceState) {
     ThemeEngine.registerThemeListener(this, onThemeChangedListener);
 }
 ```
+
+That's it. Now you can define in your `OnThemeChangedListener`'s methods what you want to do if a color value has changed.
