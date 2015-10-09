@@ -54,3 +54,10 @@ public class MainActivity extends AppCompatActivity {
     //.... your activity code
 }
 ```
+
+Now you have to register your `OnThemeChangedListener` interface at your ThemeEngine instance.
+To do so, all you have to do is to add a single line on the bottom of your `onCreate()` method:
+
+```java
+ThemeEngine.registerThemeListener(this, onThemeChangedListener);
+```
