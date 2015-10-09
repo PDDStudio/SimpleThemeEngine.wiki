@@ -59,5 +59,10 @@ Now you have to register your `OnThemeChangedListener` interface at your ThemeEn
 To do so, all you have to do is to add a single line on the bottom of your `onCreate()` method:
 
 ```java
-ThemeEngine.registerThemeListener(this, onThemeChangedListener);
+@Override
+protected void onCreate(Bundle savedInstanceState) {
+    //...
+    //after the other stuff you do in your onCreate() method
+    ThemeEngine.registerThemeListener(this, onThemeChangedListener);
+}
 ```
